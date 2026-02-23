@@ -1,0 +1,18 @@
+{
+  "courses": [
+    {
+      "title": "ReactJS Cơ Bản",
+      "price": 100000,
+      "category": "JavaScript",
+      "year": 2026,
+      "id": 1
+    },
+    {
+      "title": "TypeScript cơ bản",
+      "price": 1000,
+      "category": "TypeScript",
+      "year": 2025,
+      "id": 2
+    }
+  ]
+}
